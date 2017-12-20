@@ -8,5 +8,5 @@
 ### * Tags
 
 # Bonus MVP Features:
-_### * Favorites, _
-_### * Follows_
+_ ### * Favorites, _
+_ ### * Follows_
