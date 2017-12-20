@@ -1,12 +1,12 @@
-Required MVP features: 
-* Auth, 
-* Heroku,
-* Production Readme,
-* Photos,
-* Albums,
-* Comments,
-* Tags
+# Required MVP features: 
+### * Auth, 
+### * Heroku,
+### * Production Readme,
+### * Photos,
+### * Albums,
+### * Comments,
+### * Tags
 
-Bonus MVP Features:
-* Favorites, 
-* Follows
+# Bonus MVP Features:
+_### * Favorites, _
+_### * Follows_
