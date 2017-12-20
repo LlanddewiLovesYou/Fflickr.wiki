@@ -10,4 +10,4 @@
 
 5. ### [Sample State](https://github.com/LlanddewiLovesYou/Fflickr/wiki/Sample-State)
 
-6. ### [Wireframes](https://github.com/LlanddewiLovesYou/Fflickr/wiki/Sample-State)
+6. ### [Wireframes](https://github.com/LlanddewiLovesYou/Fflickr/wiki/Wireframes)
