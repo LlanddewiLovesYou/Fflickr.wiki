@@ -16,7 +16,7 @@
 * Adequate and appropriate seeds for demonstration
 ### * Albums
 * Users can organize photos into albums
-* Users can arrange photos in a certain order
+* Users can arrange photos in a certain order__
 * Adequate styling
 * Smooth bug-free navigation
 * Adequate and appropriate seeds for demonstration
