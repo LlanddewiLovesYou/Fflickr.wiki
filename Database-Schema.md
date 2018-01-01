@@ -1,3 +1,3 @@
 # Database Schema
 
-![](https://github.com/LlanddewiLovesYou/Fflickr/blob/master/Fflickr%20Schema%20(2).png)
+![](https://github.com/LlanddewiLovesYou/Fflickr/blob/master/schema_with_timestamps_v2.png)
