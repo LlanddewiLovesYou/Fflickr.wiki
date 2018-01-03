@@ -1,1 +1,1 @@
-![](https://github.com/LlanddewiLovesYou/Fflickr/blob/master/Fflickr%20Component%20Hierarchy.jpg)
+![](https://github.com/LlanddewiLovesYou/Fflickr/blob/master/wiki/Fflickr%20Component%20Hierarchy%20(1).pdf)
